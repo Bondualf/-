@@ -1,0 +1,114 @@
+! всплывающаяя хуйня - исходный текст
+translate.goog##.skiptranslate.VIpgJd-yAWNEb-L7lbkb.VIpgJd-suEOdc
+
+www.youtube.com##yt-button-view-model.ytd-menu-renderer.style-scope
+www.youtube.com###buttons > ytd-button-renderer.ytd-masthead.style-scope
+www.youtube.com###top-level-buttons-computed > yt-button-view-model.ytd-menu-renderer
+www.youtube.com###button-shape
+! скроет кнопку субтитров (иконку) на всех видео YouTube
+www.youtube.com##.ytp-subtitles-button
+www.youtube.com##.ytp-caption-window-container
+
+www.google.com##.logo
+www.google.com##.NkCsjc.fFI3rb
+www.google.com##.XDyW0e
+www.google.com##.nDcEnd
+www.google.com##.dRYYxd
+
+! всплывающаяя хуйня - Сделать Яндекс поиском по умолчанию?
+yandex.ru##[data-rid*="default-search"] { display: none !important; }
+yandex.ru##.Distribution-Popup.Distribution-Popup_visible { display: none !important; }
+yandex.ru##.Distribution-Popup { display: none !important; }
+
+||whoer.net/images/backgrounds/dnsleak-bg.svg$image
+whoer.net##.isNotWhoerUser.main-ip-info__ip
+whoer.net##.header__nav > .button.header__button
+whoer.net##.section_plans.section_blue.section
+whoer.net##.popup-counter-deal
+whoer.net##.safe-block__wrapper > .main-ip-info__ip
+whoer.net##.general-page-topbar
+whoer.net##.banner__container
+
+xakep.ru###enpop
+
+check.torproject.org###donate
+check.torproject.org##.project
+
+www.windowssearch-exp.com###OverlayMask
+www.windowssearch-exp.com##.insightsOverlay
+
+gpt-open.ru##.prem-wrapper
+gpt-open.ru##.assist-col.col
+gpt-open.ru##.back-to-chat
+
+trychatgpt.ru###rec592956128 > .t-cover
+trychatgpt.ru##.main-support-button
+trychatgpt.ru##.founder.message
+trychatgpt.ru##.w-full > div:nth-of-type(3) > div
+trychatgpt.ru##.w-full > div:nth-of-type(4) > div
+trychatgpt.ru##.w-full > div:nth-of-type(1) > div
+trychatgpt.ru##.px-6.py-6.gap-y-6.flex-col.items-center.text-center.flex
+trychatgpt.ru##.control-buttons
+trychatgpt.ru##.flex-row.flex.text-center.py-5.pb-5
+
+discord.com##div.layerContainer_a2fcaa:nth-of-type(4)
+
+! 2 февр. 2025 г. https://colorize.cc
+! colorize.cc##.flex.flex-main-start.flex-col.right_section.hello
+! colorize.cc##.video-preview-container
+
+! 13 февр. 2025 г. https://play.google.com
+play.google.com##c-wiz:nth-of-type(4) > .HcyOxe
+
+! 14 февр. 2025 г. https://gpt-chatbot.ru
+gpt-chatbot.ru##.style-tb-border.header-fw.header-5.rb-section.header-wrap
+gpt-chatbot.ru##.elementor-element-1969790.elementor-element.elementor-top-column.elementor-col-100.elementor-column
+gpt-chatbot.ru##.elementor-section-height-default.elementor-section-boxed.elementor-element-ca67fc2.elementor-element.elementor-top-section.elementor-section
+gpt-chatbot.ru##.elementor-section-height-default.elementor-section-boxed.elementor-element-b5f2a24.elementor-element.elementor-top-section.elementor-section
+gpt-chatbot.ru##.elementor-section-height-default.elementor-section-boxed.elementor-element-24eed0d.elementor-element.elementor-top-section.elementor-section > .elementor-column-gap-default.elementor-container
+gpt-chatbot.ru##.elementor-column-gap-narrow.elementor-container
+gpt-chatbot.ru##.elementor-section-height-default.elementor-section-boxed.elementor-element-80654cc.elementor-element.elementor-top-section.elementor-section
+gpt-chatbot.ru##.elementor-section-height-default.elementor-section-boxed.elementor-element-4a2e08a.elementor-element.elementor-top-section.elementor-section
+gpt-chatbot.ru##.footer-etemplate.rb-section.footer-wrap
+gpt-chatbot.ru##.elementor-section-height-default.elementor-section-full_width.elementor-element-27b4eff.elementor-element.elementor-top-section.elementor-section
+gpt-chatbot.ru##.elementor-section-height-default.elementor-section-full_width.elementor-element-cf024af.elementor-element.elementor-top-section.elementor-section
+
+! 23 февр. 2025 г. https://app.photoroom.com
+app.photoroom.com##.p-4.gap-6.flex-col.flex-1.flex > .gap-3.items-center.flex
+app.photoroom.com##.\[\&\>\*\:not\(\:first-child\)\]\:flex-shrink-0.\[\&\>\*\:first-child\]\:truncate.\[\&\>\*\:first-child\]\:mr-auto.pb-2.gap-3.justify-end.items-center.w-full.flex
+app.photoroom.com##.gap-5.flex-col.flex > .justify-center.flex
+
+! 24 февр. 2025 г. https://www.youtube.com
+www.youtube.com###chat-container
+
+! 9 мар. 2025 г. https://yandex.ru
+||avatars.mds.yandex.net/i?id=5198b9ded828eec2af4ed647ef89e7014c3d0468-13316175-images-thumbs&n=13$image
+
+! 6 апр. 2025 г. https://picwish.com
+picwish.com##.bg-black\/50.items-center.flex.h-full.w-full.left-0.top-0.fixed
+
+! 13 апр. 2025 г. https://www.genspark.ai
+www.genspark.ai##.window_body
+
+! 24 мая 2025 г. https://unclothy.com
+unclothy.com##.overflow-x-hidden.py-4.rounded-xl.h-full.w-full.relative.group
+
+! 29 июл. 2025 г. https://www.gismeteo.ru
+www.gismeteo.ru##div.content-column:nth-of-type(2)
+
+! 13 авг. 2025 г. https://www.gismeteo.ru
+www.gismeteo.ru##.is-active.js-login-wall.widget-login-wall.widget-note-wrap
+
+! 29 сент. 2025 г. https://www.tikfork.com
+www.tikfork.com##.result-setion-left
+www.tikfork.com###promo-popup
+
+! 1 дек. 2025 г. https://whoer.net
+whoer.net###wade-banner
+
+! 1 дек. 2025 г. https://x.com
+x.com##.r-1ny4l3l.r-1loqt21.r-1sg8ghl.r-u8s1d.r-yxjdg8.r-1u8kdu.r-1994a6e.r-bxbwst.r-1i1ao36.r-oiedvh.r-yn5ncy.r-1g4g62n.css-175oi2r
+
+! 12 дек. 2025 г. https://whoer.net
+whoer.net##.banner-carousel
+
